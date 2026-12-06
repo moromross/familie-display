@@ -2,15 +2,15 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Familie Display//DE
 BEGIN:VEVENT
-DTSTART:20261207
-DTEND:20261207
-SUMMARY:📝 REL (2)
-DESCRIPTION:Freiwillig: Wer am 15.12. gerne beim lebendigen Adventskalender mitwirken möchte\, gibt bitte die Anmeldung dafür bei mir am 7.12. ab. Ich freue mich auf euch!
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261208
 DTEND:20261208
 SUMMARY:📝 MAT
 DESCRIPTION:Schuhe bis Samstag 18:00 Uhr für den Nikolaustag putzen! 🎅🤶
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20261207
+DTEND:20261207
+SUMMARY:📝 REL (2)
+DESCRIPTION:Freiwillig: Wer am 15.12. gerne beim lebendigen Adventskalender mitwirken möchte\, gibt bitte die Anmeldung dafür bei mir am 7.12. ab. Ich freue mich auf euch!
 END:VEVENT
 END:VCALENDAR
